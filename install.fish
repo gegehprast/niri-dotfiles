@@ -14,4 +14,9 @@ echo "Setting KDE icon theme..."
 kwriteconfig6 --file kdeglobals --group Icons --key Theme Papirus-Dark
 rm -rf ~/.cache/thumbnails/*
 
+# Dolphin's "Open Terminal Here" defaults to Konsole, which isn't installed.
+echo "Setting KDE default terminal..."
+kwriteconfig6 --file kdeglobals --group General --key TerminalApplication kitty
+kwriteconfig6 --file kdeglobals --group General --key TerminalService kitty.desktop
+
 echo "Setup complete!"
