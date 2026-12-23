@@ -220,6 +220,7 @@ spawn-sh-at-startup "gnome-keyring-daemon --start --components=secrets"
 spawn-sh-at-startup "noctalia"
 spawn-sh-at-startup "~/.config/niri/scripts/autolock.fish"
 spawn-sh-at-startup "~/.config/niri/scripts/personal_autostart.fish"
+spawn-sh-at-startup "~/.config/niri/scripts/emulator_aspect.fish"
 // spawn-sh-at-startup "sleep 5; ~/.config/niri/scripts/xwayland_discord.fish &"
 spawn-sh-at-startup "sleep 5; ~/.config/niri/scripts/xwayland_steam.fish &"
 spawn-sh-at-startup "sleep 5; equibop &"
@@ -492,6 +493,16 @@ window-rule {
     open-floating true
     default-column-width { fixed 1080; }
     default-window-height { fixed 920; }
+}
+
+// Android Emulator main window: column width is set by
+// scripts/emulator_aspect.fish to match the skin's aspect ratio.
+
+// Emulator side toolbar: tiled, keeping its own size
+window-rule {
+    match app-id=r#"^Emulator$"# title=r#"^Emulator$"#
+    open-floating false
+    default-column-width {}
 }
 
 // Blur translucent windows (niri 26.04+)
