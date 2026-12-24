@@ -18,6 +18,8 @@ paru -S --needed \
     archlinux-xdg-menu \
     dolphin \
     gwenview \
+    kimageformats \
+    libheif \
     yazi \
     zoxide \
     starship \
