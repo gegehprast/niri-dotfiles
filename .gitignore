@@ -10,10 +10,12 @@
 .config/gtk-4.0/noctalia*.css
 
 # Personal scripts
-.config/niri/scripts/personal_autostart.fish
+.config/niri/scripts/*.local.fish
 
 # Rewritten by noctalia on every theme change
 .config/kdeglobals
 
 # Machine-local fish config (secrets)
 .config/fish/config.local.fish
+
+ignores/

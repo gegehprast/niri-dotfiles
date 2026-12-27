@@ -48,7 +48,7 @@ output "DP-1" {
 
 output "HDMI-A-1" {
     mode "3440x1440@239.999"
-    position x=0 y=0
+    position x=3440 y=0
     off
 }
 
@@ -218,7 +218,7 @@ spawn-sh-at-startup "dbus-update-activation-environment --systemd --all"
 spawn-sh-at-startup "gnome-keyring-daemon --start --components=secrets"
 spawn-sh-at-startup "noctalia"
 spawn-sh-at-startup "~/.config/niri/scripts/autolock.fish"
-spawn-sh-at-startup "~/.config/niri/scripts/personal_autostart.fish"
+spawn-sh-at-startup "~/.config/niri/scripts/personal_autostart.local.fish"
 spawn-sh-at-startup "~/.config/niri/scripts/emulator_aspect.fish"
 // spawn-sh-at-startup "sleep 5; ~/.config/niri/scripts/xwayland_discord.fish &"
 spawn-sh-at-startup "sleep 5; ~/.config/niri/scripts/xwayland_steam.fish &"
