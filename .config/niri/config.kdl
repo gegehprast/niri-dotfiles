@@ -64,7 +64,6 @@ binds {
     MOD+SHIFT+KP_Enter                  hotkey-overlay-title="kitty quick access terminal" { spawn-sh "kitten quick-access-terminal"; }
     MOD+SPACE                           hotkey-overlay-title="Open App Launcher: noctalia" { spawn-sh "~/.config/niri/scripts/launcher_toggle.fish app"; }
     MOD+B                               hotkey-overlay-title="Open Browser: zen" { spawn-sh "zen-browser"; }
-    // MOD+B                               hotkey-overlay-title="Open Browser: zen" { spawn-sh "~/.config/niri/scripts/xwayland_zen.fish"; }
     MOD+CTRL+ALT+L                      hotkey-overlay-title="Lock Screen: noctalia lock" { spawn-sh "noctalia msg session lock"; }
     MOD+COMMA                           hotkey-overlay-title="Noctalia setting" { spawn-sh "noctalia msg settings-toggle"; }
     MOD+PERIOD                          hotkey-overlay-title="Noctalia control center" { spawn-sh "noctalia msg panel-toggle control-center"; }
