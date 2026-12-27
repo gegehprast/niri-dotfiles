@@ -14,3 +14,6 @@
 
 # Rewritten by noctalia on every theme change
 .config/kdeglobals
+
+# Machine-local fish config (secrets)
+.config/fish/config.local.fish

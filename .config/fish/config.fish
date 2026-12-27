@@ -106,3 +106,8 @@ alias wp=wpctl
 # bun
 set --export BUN_INSTALL "$HOME/.bun"
 set --export PATH $BUN_INSTALL/bin $PATH
+
+# machine-local settings and secrets (git ignored)
+if test -f $__fish_config_dir/config.local.fish
+    source $__fish_config_dir/config.local.fish
+end
