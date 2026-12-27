@@ -68,7 +68,7 @@ binds {
     MOD+COMMA                           hotkey-overlay-title="Noctalia setting" { spawn-sh "noctalia msg settings-toggle"; }
     MOD+PERIOD                          hotkey-overlay-title="Noctalia control center" { spawn-sh "noctalia msg panel-toggle control-center"; }
     MOD+E                               hotkey-overlay-title="File Manager: Dolphin" { spawn-sh "dolphin"; }
-    MOD+C                               hotkey-overlay-title="VS Code" { spawn-sh "~/.config/niri/scripts/xwayland_code.fish"; }
+    MOD+C                               hotkey-overlay-title="VS Code" { spawn-sh "code"; }
     MOD+V                               hotkey-overlay-title="Clipboard History: noctalia" { spawn-sh "noctalia msg panel-toggle clipboard"; }
     MOD+W                               hotkey-overlay-title="Switch Window: noctalia" { spawn-sh "~/.config/niri/scripts/launcher_toggle.fish win"; }
 
